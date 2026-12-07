@@ -1,7 +1,6 @@
 # mini-inference-platform
 
-A small, production-style LLM inference platform — a miniature version of
-what teams like Baseten run. Built to learn ML infrastructure properly and
+A small, production-style LLM inference platform. Built to learn ML infrastructure properly and
 to show it: every component maps to a real job on an inference platform,
 and the README carries measured numbers, not claims.
 
